@@ -16,3 +16,19 @@ Mans digitālais portfolio sastāv no 3 daļām: "Par mani", "Mani darbi", "Kont
  būs ieskats par 3 maniem darbiem, kurus apskatot var ieraudzīt to ko es spēju izveidot.
 ## Kontaktinformācija sadaļā:
  ir pogas uz kurām uzspiežot var nokļūt uz maniem sociālajiem tīkliem, kur var ar mani sazināties.
+
+# Kādas tehnoloģijas izmantoju portfolio izveidei?
+## html
+html tiek pielietots lapas izveidei un informācijas iekļaušanai.
+## css
+css tiek izmantots lapas izskata noformēšanai.
+## javascript
+piešķir funkcijas ar komandām iekš portfolio.
+
+#Pamācības:
+
+1.https://www.w3schools.com/
+
+2.https://www.youtube.com/
+
+3. un skolotājas palīdzība.
